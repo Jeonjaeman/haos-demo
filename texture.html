@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Texture &amp; Color — HAOS × Sto</title>
+<meta name="description" content="Fine·Linear·Rough·Effect 텍스처 라이브러리와 72 색조의 Sto 컬러 아키텍처. 3D 컬러 스페이스에서 색을 탐색하고 색상코드로 검색하세요.">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/texture.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<!-- NAV -->
+<header class="nav" data-solid="auto">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__brand">HA<b>O</b>S <small>× STO</small></a>
+    <nav class="nav__menu">
+      <div class="nav__item" data-mega="company"><a class="nav__link" href="company.html">Company</a></div>
+      <div class="nav__item" data-mega="products"><a class="nav__link" href="products.html">Products</a></div>
+      <div class="nav__item" data-mega="texture"><a class="nav__link is-active" href="texture.html">Texture</a></div>
+      <div class="nav__item" data-mega="support"><a class="nav__link" href="support.html">Support</a></div>
+      <div class="nav__item" data-mega="reference"><a class="nav__link" href="reference.html">Reference</a></div>
+    </nav>
+    <div class="nav__right">
+      <span class="nav__lang"><b>KR</b> / EN</span>
+      <a href="support.html#contact" class="nav__cta">Contact</a>
+      <button class="nav__burger" aria-label="메뉴"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mega">
+  <div class="mega__panel" data-panel="company" hidden><div class="mega__inner">
+    <div class="mega__lead"><h3>Company</h3><p>Sto와 HAOS의 비전, 친환경 철학과 글로벌 레퍼런스.</p></div>
+    <div class="mega__cols"><div class="mega__col"><h4>About</h4><a href="company.html#about">About Sto / HAOS</a><a href="company.html#vision">비전 &amp; 연혁</a></div><div class="mega__col"><h4>Responsibility</h4><a href="company.html#sustain">Sustainability</a><a href="company.html#cert">친환경 인증</a></div><div class="mega__col"><h4>Contact</h4><a href="company.html#location">오시는 길</a><a href="support.html#contact">문의하기</a></div></div>
+  </div></div>
+  <div class="mega__panel" data-panel="products" hidden><div class="mega__inner">
+    <div class="mega__lead"><h3>Products &amp; Services</h3><p>파사드·흡음·인테리어 마감 시스템 라인업.</p></div>
+    <div class="mega__cols"><div class="mega__col"><h4>Façade</h4><a href="products.html#facade">Overview</a><a href="products.html#facade">RSC · StoVentec</a><a href="products.html#facade">EWIS · StoTherm</a><a href="products.html#facade">Render System</a></div><div class="mega__col"><h4>Acoustic</h4><a href="products.html#acoustic">Overview</a><a href="products.html#acoustic">StoSilent Distance</a><a href="products.html#acoustic">Direct · Compact</a></div><div class="mega__col"><h4>Interior</h4><a href="products.html#interior">Overview</a><a href="products.html#interior">Render · Paint</a><a href="products.html#lists">Product Lists</a></div></div>
+  </div></div>
+  <div class="mega__panel" data-panel="texture" hidden><div class="mega__inner">
+    <div class="mega__lead"><h3>Texture &amp; Color</h3><p>텍스처 라이브러리와 컬러 시스템.</p></div>
+    <div class="mega__cols"><div class="mega__col"><h4>Texture</h4><a href="#tex">Fine</a><a href="#tex">Linear</a><a href="#tex">Rough</a><a href="#tex">Effect</a></div><div class="mega__col"><h4>Sto Color</h4><a href="#color">Color Architecture</a><a href="#color">3D Color Space</a><a href="#color">Color Search</a></div></div>
+  </div></div>
+  <div class="mega__panel" data-panel="support" hidden><div class="mega__inner">
+    <div class="mega__lead"><h3>Support</h3><p>도면·기술자료·인증서와 문의 창구.</p></div>
+    <div class="mega__cols"><div class="mega__col"><h4>Resources</h4><a href="support.html#mapping">Mapping (CAD/BIM)</a><a href="support.html#tech">Technical Data</a><a href="support.html#toolkit">Color Toolkit</a></div><div class="mega__col"><h4>Documents</h4><a href="support.html#tech">TDS · 성적서</a><a href="support.html#tech">인증서 · 카탈로그</a><a href="support.html#tech">MSDS</a></div><div class="mega__col"><h4>Contact</h4><a href="support.html#contact">Q&amp;A · 문의</a></div></div>
+  </div></div>
+  <div class="mega__panel" data-panel="reference" hidden><div class="mega__inner">
+    <div class="mega__lead"><h3>Reference</h3><p>국내외 적용 사례.</p></div>
+    <div class="mega__cols"><div class="mega__col"><h4>Gallery</h4><a href="reference.html#gallery">국내 사례</a><a href="reference.html#gallery">해외 사례</a></div><div class="mega__col"><h4>Search</h4><a href="reference.html#gallery">Filter Search</a></div></div>
+  </div></div>
+</div>
+<nav class="mobile-menu">
+  <a href="company.html">Company <small>회사소개</small></a>
+  <a href="products.html">Products <small>제품 · 시스템</small></a>
+  <a href="texture.html">Texture <small>텍스처 · 컬러</small></a>
+  <a href="support.html">Support <small>자료 · 문의</small></a>
+  <a href="reference.html">Reference <small>시공 사례</small></a>
+  <a href="support.html#contact">Contact <small>문의하기</small></a>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="phero">
+  <div class="phero__bg"><img src="assets/img/texture-rough.jpg" alt="Texture"></div>
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Home</a> / <span>Texture &amp; Color</span></p>
+    <h1>질감과 색</h1>
+    <p>마감의 표정을 결정하는 텍스처 라이브러리와 72 색조의 컬러 아키텍처.</p>
+  </div>
+</section>
+
+<!-- ===== TEXTURE ===== -->
+<section class="section" id="tex">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">3.1 — Texture</p>
+      <h2 class="display">네 갈래의 텍스처</h2>
+      <p class="lead">Fine · Linear · Rough · Effect. 입자 크기와 시공 방향, 가공 방식에 따라 표면의 질감이 달라집니다. 텍스처를 클릭하면 상세 사양이 표시됩니다.</p>
+    </div>
+    <div class="texfilter" data-reveal>
+      <button class="texf is-active" data-cat="all">All</button>
+      <button class="texf" data-cat="fine">Fine</button>
+      <button class="texf" data-cat="linear">Linear</button>
+      <button class="texf" data-cat="rough">Rough</button>
+      <button class="texf" data-cat="effect">Effect</button>
+    </div>
+    <div class="texgrid" id="texgrid"><!-- injected by JS --></div>
+  </div>
+</section>
+
+<!-- ===== STO COLOR 3D ===== -->
+<section class="section section--ink" id="color">
+  <div class="wrap">
+    <div class="colorhead" data-reveal>
+      <div>
+        <p class="eyebrow">3.2 — Sto Color</p>
+        <h2 class="display" style="color:#fff">3D 컬러 스페이스</h2>
+        <p class="lead" style="color:rgba(255,255,255,.7)">72개 색조 영역으로 구성된 Sto 컬러 아키텍처. 드래그해 색 공간을 회전하고, 색상 코드로 검색하세요.</p>
+      </div>
+      <form class="colorsearch" id="colorsearch" autocomplete="off">
+        <label>색상 코드 검색</label>
+        <div class="colorsearch__in">
+          <input type="text" id="codeinput" placeholder="예: 32301 · 38110 · 09312" inputmode="numeric">
+          <button type="submit" class="btn btn--accent">검색</button>
+        </div>
+        <p class="colorsearch__hint" id="searchhint">5자리 코드를 입력하면 해당 색을 정면으로 회전합니다.</p>
+      </form>
+    </div>
+
+    <div class="colorstage" data-reveal>
+      <div class="colorspace" id="colorspace">
+        <div class="colordrum" id="colordrum"><!-- chips injected --></div>
+      </div>
+      <div class="colorpanel" id="colorpanel">
+        <div class="colorpanel__swatch" id="cpSwatch"></div>
+        <div class="colorpanel__meta">
+          <span class="mono" id="cpCode">—</span>
+          <h4 id="cpName">색을 선택하세요</h4>
+          <ul>
+            <li><span>RGB</span><b id="cpRgb">—</b></li>
+            <li><span>HEX</span><b id="cpHex">—</b></li>
+            <li><span>LRV</span><b id="cpLrv">—</b></li>
+          </ul>
+          <p class="colorpanel__note">LRV(명도 반사율)은 외장 적용 시 열·내구 성능에 영향을 줍니다. 어두운 색일수록 표면 온도가 높아질 수 있습니다.</p>
+        </div>
+      </div>
+    </div>
+    <div class="colortip" data-reveal>💡 마우스 드래그(또는 터치)로 회전 · 색 타일 클릭 시 정보 표시 · 자동 회전은 조작 시 멈춥니다.</div>
+  </div>
+</section>
+
+<!-- TEXTURE POPUP -->
+<div class="modal" id="m-tex"><div class="modal__veil" data-modal-close></div>
+  <div class="modal__box texbox"><button class="modal__close" data-modal-close>✕</button>
+    <div class="texbox__grid">
+      <div class="texbox__media"><img id="tbImg" src="assets/img/texture-fine.jpg" alt=""></div>
+      <div class="texbox__txt">
+        <p class="eyebrow" id="tbCat">Fine</p>
+        <h3 class="display" id="tbName">StoSignature · Fine 10</h3>
+        <div class="texbox__rows">
+          <div><h6>Colloquial name</h6><p id="tbColloquial">매끄러운 그루브 콘크리트 질감</p></div>
+          <div><h6>Description</h6><p id="tbDesc">미세 입자 렌더를 흙손으로 도포 후 그루브·샌딩 처리한 텍스처.</p></div>
+          <div><h6>Activity</h6><p id="tbActivity">도포(Tooling) · 평활(Smoothing) · 연마(Grinding)</p></div>
+          <div><h6>Standard sample</h6><p id="tbSample">Sto K 1.5 · StoSilco K 2.0/3.0</p></div>
+          <div><h6>Application</h6><p id="tbApp">Sto K 1.5 (apply) · texture 10 mm²/2.3 kg/m²</p></div>
+        </div>
+        <div class="texbox__tip"><b>Hints &amp; tips</b><span id="tbTip">텍스처 패턴은 입자 크기, 흙손 방향과 압력, 연마 정도로 결정됩니다.</span></div>
+        <div class="texbox__actions">
+          <button class="chip is-active">+ Effect</button>
+          <button class="chip">Application</button>
+          <a class="chip" href="reference.html">References →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div><div class="footer__brand">HA<b>O</b>S</div><p>독일 Sto 한국 공식 총판<br>건축 마감재 시스템 · 텍스처 · 컬러 솔루션</p></div>
+      <div><h5>Menu</h5><div class="footer__links"><a href="company.html">Company</a><a href="products.html">Products</a><a href="texture.html">Texture</a><a href="support.html">Support</a><a href="reference.html">Reference</a></div></div>
+      <div><h5>Resources</h5><div class="footer__links"><a href="support.html#tech">Technical Data</a><a href="support.html#tech">인증서</a><a href="support.html#mapping">CAD / BIM</a><a href="support.html#toolkit">카탈로그</a></div></div>
+      <div><h5>Contact</h5><p>서울특별시 강남구 테헤란로 000<br>T. 02-0000-0000<br>E. info@haos-sto.demo<br>평일 09:00 – 18:00</p></div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> HAOS × Sto (Demo). made by 탱탱소프트</span>
+      <span><a href="support.html#contact">관리자 페이지</a> · 개인정보처리방침 · 이용약관</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/texture.js"></script>
+</body>
+</html>
